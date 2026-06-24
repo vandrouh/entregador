@@ -1,7 +1,11 @@
 {
+<<<<<<< HEAD
   "editor.codeActionsOnSave": {
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
   }
 }
+=======
+}
+>>>>>>> e5f73f1 (mobile conectando com a API)
